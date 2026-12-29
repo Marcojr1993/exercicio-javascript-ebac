@@ -1,0 +1,11 @@
+{
+  "name": "exercicio-javascript-ebac",
+  "version": "1.0.0",
+  "description": "Exercícios de Javascript e testes de unidade com Jest - EBAC",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
